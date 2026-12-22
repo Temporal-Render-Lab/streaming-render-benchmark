@@ -1,0 +1,125 @@
+{
+  "kind": "synthetic_test",
+  "cases": [
+    {
+      "trial_id": "toy-1",
+      "model_revision": "synthetic-not-a-model",
+      "seed": 0,
+      "reference_id": "toy",
+      "display_budget_ms": 100,
+      "denoise_steps": 4,
+      "decoder_id": "synthetic",
+      "scoring_protocol": "toy labels",
+      "history": "bad",
+      "state": "change",
+      "commands": [
+        {
+          "id": "event-1",
+          "arrival_ms": 0,
+          "deadline_ms": 100,
+          "required": true
+        }
+      ],
+      "frames": [
+        {
+          "command_id": "event-1",
+          "decoded_ms": 30,
+          "display_ms": 120,
+          "geometry_ok": true,
+          "appearance_ok": true,
+          "sharpness_ok": true
+        }
+      ]
+    },
+    {
+      "trial_id": "toy-1",
+      "model_revision": "synthetic-not-a-model",
+      "seed": 0,
+      "reference_id": "toy",
+      "display_budget_ms": 100,
+      "denoise_steps": 4,
+      "decoder_id": "synthetic",
+      "scoring_protocol": "toy labels",
+      "history": "bad",
+      "state": "hold",
+      "commands": [
+        {
+          "id": "event-1",
+          "arrival_ms": 0,
+          "deadline_ms": 100,
+          "required": true
+        }
+      ],
+      "frames": [
+        {
+          "command_id": "event-1",
+          "decoded_ms": 30,
+          "display_ms": 80,
+          "geometry_ok": true,
+          "appearance_ok": true,
+          "sharpness_ok": false
+        }
+      ]
+    },
+    {
+      "trial_id": "toy-1",
+      "model_revision": "synthetic-not-a-model",
+      "seed": 0,
+      "reference_id": "toy",
+      "display_budget_ms": 100,
+      "denoise_steps": 4,
+      "decoder_id": "synthetic",
+      "scoring_protocol": "toy labels",
+      "history": "clean",
+      "state": "change",
+      "commands": [
+        {
+          "id": "event-1",
+          "arrival_ms": 0,
+          "deadline_ms": 100,
+          "required": true
+        }
+      ],
+      "frames": [
+        {
+          "command_id": "event-1",
+          "decoded_ms": 30,
+          "display_ms": null,
+          "geometry_ok": true,
+          "appearance_ok": true,
+          "sharpness_ok": true
+        }
+      ]
+    },
+    {
+      "trial_id": "toy-1",
+      "model_revision": "synthetic-not-a-model",
+      "seed": 0,
+      "reference_id": "toy",
+      "display_budget_ms": 100,
+      "denoise_steps": 4,
+      "decoder_id": "synthetic",
+      "scoring_protocol": "toy labels",
+      "history": "clean",
+      "state": "hold",
+      "commands": [
+        {
+          "id": "event-1",
+          "arrival_ms": 0,
+          "deadline_ms": 100,
+          "required": true
+        }
+      ],
+      "frames": [
+        {
+          "command_id": "event-1",
+          "decoded_ms": 30,
+          "display_ms": 80,
+          "geometry_ok": true,
+          "appearance_ok": true,
+          "sharpness_ok": true
+        }
+      ]
+    }
+  ]
+}

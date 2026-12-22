@@ -1,0 +1,48 @@
+{
+  "kind": "synthetic_test",
+  "trials": {
+    "toy-1": {
+      "bad/change": {
+        "required": 1,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "missed": [
+          "event-1"
+        ],
+        "latency_ms_success_only": [],
+        "median_ms_success_only": null
+      },
+      "bad/hold": {
+        "required": 1,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "missed": [
+          "event-1"
+        ],
+        "latency_ms_success_only": [],
+        "median_ms_success_only": null
+      },
+      "clean/change": {
+        "required": 1,
+        "hits": 0,
+        "hit_rate": 0.0,
+        "missed": [
+          "event-1"
+        ],
+        "latency_ms_success_only": [],
+        "median_ms_success_only": null
+      },
+      "clean/hold": {
+        "required": 1,
+        "hits": 1,
+        "hit_rate": 1.0,
+        "missed": [],
+        "latency_ms_success_only": [
+          80
+        ],
+        "median_ms_success_only": 80
+      }
+    }
+  },
+  "notice": "Conditional latency does not include misses. Compare per-cell hit rates separately."
+}
